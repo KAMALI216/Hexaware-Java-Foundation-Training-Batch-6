@@ -1,0 +1,12 @@
+2026-12-29T10:05:12|ERROR|Auth|250|Database connection failed
+2026-12-29T10:15:30|INFO|Payment|120|Payment successful
+2026-12-29T10:25:45|ERROR|Auth|350|Invalid login credentials
+2026-12-29T11:05:10|ERROR|Payment|450|Payment gateway timeout
+2026-12-29T11:15:20|WARN|User|180|Slow response detected
+2026-12-29T11:25:30|ERROR|User|300|Database connection failed
+2026-12-29T12:05:40|ERROR|Auth|500|Session expired
+2026-12-29T12:15:50|INFO|Payment|100|Payment successful
+2026-12-29T12:25:55|ERROR|Payment|600|Service unavailable
+2026-12-29T13:05:10|ERROR|User|200|Invalid request
+2026-12-29T13:15:20|ERROR|Auth|700|Authentication failed
+INVALID LOG LINE
